@@ -52,18 +52,17 @@ Verification transparency: These results describe a specific test run. They do n
 
 The following screenshots are original images of the HAMMA EXCHANGE interface.
 
-Screenshot 1
+### Screenshot 1
 
-"HAMMA EXCHANGE Platform Screenshot 1" (./IMG_%D9%A2%D9%A0%D9%A2%D9%A6%D9%A1%D9%A2%D9%A0%D9%A2_%D9%A1%D9%A5%D9%A2%D9%A0%D9%A0%D9%A4.jpg)
+![HAMMA EXCHANGE Screenshot 1](./IMG_%D9%A2%D9%A0%D9%A2%D9%A6%D9%A1%D9%A2%D9%A0%D9%A2_%D9%A1%D9%A5%D9%A2%D9%A0%D9%A0%D9%A4.jpg)
 
-Screenshot 2
+### Screenshot 2
 
-"HAMMA EXCHANGE Platform Screenshot 2" (./IMG_%D9%A2%D9%A0%D9%A2%D9%A6%D9%A1%D9%A2%D9%A0%D9%A2_%D9%A1%D9%A5%D9%A1%D9%A8%D9%A2%D9%A0.jpg)
+![HAMMA EXCHANGE Screenshot 2](./IMG_%D9%A2%D9%A0%D9%A2%D9%A6%D9%A1%D9%A2%D9%A0%D9%A2_%D9%A1%D9%A5%D9%A1%D9%A8%D9%A2%D9%A0.jpg)
 
-Screenshot 3
+### Screenshot 3
 
-"HAMMA EXCHANGE Platform Screenshot 3" (./IMG_%D9%A2%D9%A0%D9%A2%D9%A6%D9%A1%D9%A2%D9%A0%D9%A2_%D9%A1%D9%A5%D9%A1%D9%A7%D9%A2%D9%A9.jpg)
-
+![HAMMA EXCHANGE Screenshot 3](./IMG_%D9%A2%D9%A0%D9%A2%D9%A6%D9%A1%D9%A2%D9%A0%D9%A2_%D9%A1%D9%A5%D9%A1%D9%A7%D9%A2%D9%A9.jpg)
 4. Acquisition Opportunity
 
 <sub>ASKING PRICE</sub>
